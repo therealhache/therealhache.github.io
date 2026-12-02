@@ -162,6 +162,7 @@ google.com, pub-1682595508078257, RESELLER, f08c47fec0942fa0
 copper6.com, 766114, RESELLER
 vidoomy.com, 8953515, RESELLER
 smaato.com, 1100055750, RESELLER, 07bcf65f187117b4
+undertone.com, 4325, RESELLER
 
 # Vungle / Liftoff
 vungle.com, 6b0b8cbf773d8c98a7112520, DIRECT, c107d686becd2d77
